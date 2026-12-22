@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student Records</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Student Records</h1><p>Simple HTML + CSS practical</p></header><nav aria-label="Main navigation"><a href="#add">Add Student</a><a href="#records">View Records</a></nav><main>
+<section id="add"><h2>Add Student</h2><form id="studentForm"><label for="studentName">Full name</label><input id="studentName" name="studentName" required>
+<label for="studentId">Student ID</label><input id="studentId" name="studentId" required>
+<label for="email">Email</label><input id="email" name="email" type="email" required>
+<label for="course">Course</label><select id="course" name="course" required><option value="">Choose course</option><option>B.Tech IT</option><option>B.Tech AIDS</option><option>B.Sc Computer Science</option><option>BCA</option></select>
+<button type="submit">Add Student</button></form><p id="formMessage" role="status"></p></section>
+<section id="records"><h2>Student List</h2><div class="table-wrap"><table><thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Course</th></tr></thead><tbody id="studentRows"><tr><td>ST001</td><td>Arun Kumar</td><td>arun@example.com</td><td>B.Tech IT</td></tr><tr><td>ST002</td><td>Priya S</td><td>priya@example.com</td><td>BCA</td></tr></tbody></table></div></section></main><footer><p>Student Records • HTML5 & CSS</p></footer><script src="script.js"></script></body></html>
