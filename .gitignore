@@ -1,0 +1,19 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Python / Django files for next week's work
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Build and dependency folders
+node_modules/
+dist/
+build/
